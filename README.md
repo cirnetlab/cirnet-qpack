@@ -83,8 +83,12 @@ git submodule update --init --recursive interop/qifs
 git submodule status
 ```
 
-### Step 5: Rebuild and Run Tests
+## Common Commands
+
 ```bash
+go mod tidy
+golangci-lint fmt
+golangci-lint run
 go build ./...
 go test -v ./...
 ```
