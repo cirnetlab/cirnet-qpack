@@ -8,7 +8,7 @@
 
 ![GitHub repo size](https://img.shields.io/github/repo-size/cirnetlab/cirnet-qpack)
 [![codecov](https://codecov.io/gh/cirnetlab/cirnet-qpack/graph/badge.svg?token=3G2Vj9CfzU)](https://codecov.io/gh/cirnetlab/cirnet-qpack)
-<!-- [![CodSpeed](https://img.shields.io/endpoint?url=https://codspeed.io/badge.json)](https://codspeed.io/TCQ-Network-Protocol/Qpack_Http3?utm_source=badge) -->
+[![CodSpeed](https://img.shields.io/endpoint?url=https://codspeed.io/badge.json)](https://app.codspeed.io/cirnetlab/cirnet-qpack?utm_source=badge)
 
 This is a minimal QPACK ([RFC 9204](https://datatracker.ietf.org/doc/html/rfc9204)) implementation in Go. It reuses the Huffman encoder / decoder code from the [HPACK implementation in the Go standard library](https://github.com/golang/net/tree/master/http2/hpack).
 
@@ -92,3 +92,13 @@ golangci-lint run
 go build ./...
 go test -v ./...
 ```
+
+## Benchmarks
+
+The benchmarks cover the encoder and the decoder, on small header blocks of each field type and on a real HTTP/3 request trace (`example/fb-req-hq.out.0.0.0`). Run them with:
+
+```bash
+go test -bench=. ./...
+```
+
+[CodSpeed](https://app.codspeed.io/cirnetlab/cirnet-qpack) runs them on every pull request and on `master` (see `.github/workflows/benchmark.yml`) and reports performance changes on the pull request.

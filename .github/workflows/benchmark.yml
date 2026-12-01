@@ -29,6 +29,5 @@ jobs:
         with:
           mode: walltime
           # see https://github.com/CodSpeedHQ/codspeed-go/releases
-          go-runner-version: "1.0.2"
-          run: go test -run=^$ -bench=. ./...
-          
+          go-runner-version: "1.4.0"
+          run: go test -bench=. ./...
