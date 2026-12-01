@@ -101,4 +101,6 @@ The benchmarks cover the encoder and the decoder, on small header blocks of each
 go test -bench=. ./...
 ```
 
-[CodSpeed](https://app.codspeed.io/cirnetlab/cirnet-qpack) runs them on every pull request and on `master` (see `.github/workflows/benchmark.yml`) and reports performance changes on the pull request.
+## License
+
+The code is licensed under the LicenseRef-CIRNETLAB-Proprietary-1.0. The logo and brand assets fall under the scope of LicenseRef-CIRNETLAB-Proprietary-1.0. See [assets/LICENSE.md](https://github.com/cirnetlab/cirnet-qpack/blob/master/LICENSE) for the full usage policy and details.
